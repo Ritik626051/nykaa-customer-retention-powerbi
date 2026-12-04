@@ -88,11 +88,6 @@ CAC = DIVIDE(SUM(Channels[Spend Jun-Aug (₹)]), [New Customer], 0)
 └── Nykaa_Dashboard.pbix
 ```
 
-## How to Use
-
-1. Download `Nykaa_Dashboard.pbix`.
-2. Open it in **Power BI Desktop**.
-3. Use the City Tier, Brand and Order Date filters to explore the data.
 
 ## Author
 
