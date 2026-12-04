@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that finds **why new Nykaa customers do not come back after their first order**, and what the business can do to improve the repeat rate from **about 30% to 40%**.
 
-![Dashboard Preview]([Screenshot 2026-12-04 174322.png](https://github.com/Ritik626051/nykaa-customer-retention-powerbi/blob/main/Screenshot%202026-12-04%20174322.png))
+![Dashboard Preview](https://github.com/Ritik626051/nykaa-customer-retention-powerbi/blob/main/Screenshot%202026-12-04%20174322.png)
 
 > Add your dashboard screenshot at `images/dashboard.png` so the preview shows here.
 
